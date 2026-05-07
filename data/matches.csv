@@ -1,0 +1,1217 @@
+id,season,city,team1,team2,winner
+1,2017,Hyderabad,Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad
+2,2017,Pune,Rising Pune Supergiant,Mumbai Indians,Rising Pune Supergiant
+3,2017,Rajkot,Gujarat Lions,Kolkata Knight Riders,Kolkata Knight Riders
+4,2017,Indore,Kings XI Punjab,Rising Pune Supergiant,Kings XI Punjab
+5,2017,Bengaluru,Royal Challengers Bangalore,Delhi Daredevils,Royal Challengers Bangalore
+6,2017,Hyderabad,Sunrisers Hyderabad,Gujarat Lions,Sunrisers Hyderabad
+7,2017,Mumbai,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians
+8,2017,Indore,Kings XI Punjab,Royal Challengers Bangalore,Kings XI Punjab
+9,2017,Pune,Rising Pune Supergiant,Delhi Daredevils,Delhi Daredevils
+10,2017,Mumbai,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians
+11,2017,Kolkata,Kolkata Knight Riders,Kings XI Punjab,Kolkata Knight Riders
+12,2017,Bangalore,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians
+13,2017,Rajkot,Gujarat Lions,Rising Pune Supergiant,Gujarat Lions
+14,2017,Kolkata,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders
+15,2017,Delhi,Delhi Daredevils,Kings XI Punjab,Delhi Daredevils
+16,2017,Mumbai,Mumbai Indians,Gujarat Lions,Mumbai Indians
+17,2017,Bangalore,Royal Challengers Bangalore,Rising Pune Supergiant,Rising Pune Supergiant
+18,2017,Delhi,Delhi Daredevils,Kolkata Knight Riders,Kolkata Knight Riders
+19,2017,Hyderabad,Sunrisers Hyderabad,Kings XI Punjab,Sunrisers Hyderabad
+20,2017,Rajkot,Gujarat Lions,Royal Challengers Bangalore,Royal Challengers Bangalore
+21,2017,Hyderabad,Sunrisers Hyderabad,Delhi Daredevils,Sunrisers Hyderabad
+22,2017,Indore,Kings XI Punjab,Mumbai Indians,Mumbai Indians
+23,2017,Kolkata,Kolkata Knight Riders,Gujarat Lions,Gujarat Lions
+24,2017,Mumbai,Mumbai Indians,Delhi Daredevils,Mumbai Indians
+25,2017,Pune,Rising Pune Supergiant,Sunrisers Hyderabad,Rising Pune Supergiant
+26,2017,Rajkot,Gujarat Lions,Kings XI Punjab,Kings XI Punjab
+27,2017,Kolkata,Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders
+28,2017,Mumbai,Mumbai Indians,Rising Pune Supergiant,Rising Pune Supergiant
+29,2017,Pune,Rising Pune Supergiant,Kolkata Knight Riders,Kolkata Knight Riders
+30,2017,Bangalore,Royal Challengers Bangalore,Gujarat Lions,Gujarat Lions
+31,2017,Kolkata,Kolkata Knight Riders,Delhi Daredevils,Kolkata Knight Riders
+32,2017,Chandigarh,Kings XI Punjab,Sunrisers Hyderabad,Sunrisers Hyderabad
+33,2017,Pune,Rising Pune Supergiant,Royal Challengers Bangalore,Rising Pune Supergiant
+34,2017,Rajkot,Gujarat Lions,Mumbai Indians,No Result
+35,2017,Chandigarh,Kings XI Punjab,Delhi Daredevils,Kings XI Punjab
+36,2017,Hyderabad,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad
+37,2017,Mumbai,Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians
+38,2017,Pune,Rising Pune Supergiant,Gujarat Lions,Rising Pune Supergiant
+39,2017,Delhi,Delhi Daredevils,Sunrisers Hyderabad,Delhi Daredevils
+40,2017,Kolkata,Kolkata Knight Riders,Rising Pune Supergiant,Rising Pune Supergiant
+41,2017,Delhi,Delhi Daredevils,Gujarat Lions,Delhi Daredevils
+42,2017,Bangalore,Royal Challengers Bangalore,Kings XI Punjab,Kings XI Punjab
+43,2017,Hyderabad,Sunrisers Hyderabad,Rising Pune Supergiant,Rising Pune Supergiant
+44,2017,Delhi,Delhi Daredevils,Mumbai Indians,Mumbai Indians
+45,2017,Bangalore,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders
+46,2017,Chandigarh,Kings XI Punjab,Gujarat Lions,Gujarat Lions
+47,2017,Hyderabad,Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad
+48,2017,Chandigarh,Kings XI Punjab,Kolkata Knight Riders,Kings XI Punjab
+49,2017,Kanpur,Gujarat Lions,Delhi Daredevils,Delhi Daredevils
+50,2017,Mumbai,Mumbai Indians,Kings XI Punjab,Kings XI Punjab
+51,2017,Delhi,Delhi Daredevils,Rising Pune Supergiant,Delhi Daredevils
+52,2017,Kanpur,Gujarat Lions,Sunrisers Hyderabad,Sunrisers Hyderabad
+53,2017,Kolkata,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians
+54,2017,Pune,Rising Pune Supergiant,Kings XI Punjab,Rising Pune Supergiant
+55,2017,Delhi,Delhi Daredevils,Royal Challengers Bangalore,Royal Challengers Bangalore
+56,2017,Mumbai,Mumbai Indians,Rising Pune Supergiant,Rising Pune Supergiant
+57,2017,Bangalore,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders
+58,2017,Bangalore,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians
+59,2017,Hyderabad,Mumbai Indians,Rising Pune Supergiant,Mumbai Indians
+60,2018,Mumbai,Mumbai Indians,Chennai Super Kings,Chennai Super Kings
+61,2018,Chandigarh,Delhi Daredevils,Kings XI Punjab,Kings XI Punjab
+62,2018,Kolkata,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders
+63,2018,Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad
+64,2018,Chennai,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings
+65,2018,Jaipur,Rajasthan Royals,Delhi Daredevils,Rajasthan Royals
+66,2018,Hyderabad,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad
+67,2018,Bengaluru,Kings XI Punjab,Royal Challengers Bangalore,Royal Challengers Bangalore
+68,2018,Mumbai,Mumbai Indians,Delhi Daredevils,Delhi Daredevils
+69,2018,Kolkata,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad
+70,2018,Bengaluru,Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals
+71,2018,Chandigarh,Kings XI Punjab,Chennai Super Kings,Kings XI Punjab
+72,2018,Kolkata,Kolkata Knight Riders,Delhi Daredevils,Kolkata Knight Riders
+73,2018,Mumbai,Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians
+74,2018,Jaipur,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders
+75,2018,Chandigarh,Kings XI Punjab,Sunrisers Hyderabad,Kings XI Punjab
+76,2018,Pune,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings
+77,2018,Kolkata,Kolkata Knight Riders,Kings XI Punjab,Kings XI Punjab
+78,2018,Bengaluru,Delhi Daredevils,Royal Challengers Bangalore,Royal Challengers Bangalore
+79,2018,Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings
+80,2018,Jaipur,Mumbai Indians,Rajasthan Royals,Rajasthan Royals
+81,2018,Delhi,Kings XI Punjab,Delhi Daredevils,Kings XI Punjab
+82,2018,Mumbai,Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad
+83,2018,Bengaluru,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings
+84,2018,Hyderabad,Sunrisers Hyderabad,Kings XI Punjab,Sunrisers Hyderabad
+85,2018,Delhi,Delhi Daredevils,Kolkata Knight Riders,Delhi Daredevils
+86,2018,Pune,Chennai Super Kings,Mumbai Indians,Mumbai Indians
+87,2018,Jaipur,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad
+88,2018,Bengaluru,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders
+89,2018,Pune,Chennai Super Kings,Delhi Daredevils,Chennai Super Kings
+90,2018,Bengaluru,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore
+91,2018,Delhi,Delhi Daredevils,Rajasthan Royals,Delhi Daredevils
+92,2018,Kolkata,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders
+93,2018,Indore,Kings XI Punjab,Mumbai Indians,Mumbai Indians
+94,2018,Pune,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings
+95,2018,Hyderabad,Delhi Daredevils,Sunrisers Hyderabad,Sunrisers Hyderabad
+96,2018,Mumbai,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians
+97,2018,Indore,Rajasthan Royals,Kings XI Punjab,Kings XI Punjab
+98,2018,Hyderabad,Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad
+99,2018,Jaipur,Rajasthan Royals,Kings XI Punjab,Rajasthan Royals
+100,2018,Kolkata,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians
+101,2018,Delhi,Delhi Daredevils,Sunrisers Hyderabad,Sunrisers Hyderabad
+102,2018,Jaipur,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals
+103,2018,Indore,Kolkata Knight Riders,Kings XI Punjab,Kolkata Knight Riders
+104,2018,Delhi,Delhi Daredevils,Royal Challengers Bangalore,Royal Challengers Bangalore
+105,2018,Pune,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings
+106,2018,Mumbai,Mumbai Indians,Rajasthan Royals,Rajasthan Royals
+107,2018,Indore,Kings XI Punjab,Royal Challengers Bangalore,Royal Challengers Bangalore
+108,2018,Kolkata,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders
+109,2018,Mumbai,Mumbai Indians,Kings XI Punjab,Mumbai Indians
+110,2018,Bengaluru,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore
+111,2018,Delhi,Delhi Daredevils,Chennai Super Kings,Delhi Daredevils
+112,2018,Jaipur,Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals
+113,2018,Hyderabad,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders
+114,2018,Delhi,Delhi Daredevils,Mumbai Indians,Delhi Daredevils
+115,2018,Pune,Kings XI Punjab,Chennai Super Kings,Chennai Super Kings
+116,2018,Mumbai,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings
+117,2018,Kolkata,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders
+118,2018,Kolkata,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad
+119,2018,Mumbai,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings
+120,2019,Chennai,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings
+121,2019,Kolkata,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders
+122,2019,Mumbai,Delhi Capitals,Mumbai Indians,Delhi Capitals
+123,2019,Jaipur,Kings XI Punjab,Rajasthan Royals,Kings XI Punjab
+124,2019,Delhi,Delhi Capitals,Chennai Super Kings,Chennai Super Kings
+125,2019,Kolkata,Kolkata Knight Riders,Kings XI Punjab,Kolkata Knight Riders
+126,2019,Bengaluru,Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians
+127,2019,Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad
+128,2019,Chandigarh,Mumbai Indians,Kings XI Punjab,Kings XI Punjab
+129,2019,Delhi,Kolkata Knight Riders,Delhi Capitals,No Result
+130,2019,Hyderabad,Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad
+131,2019,Chennai,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings
+132,2019,Chandigarh,Kings XI Punjab,Delhi Capitals,Kings XI Punjab
+133,2019,Jaipur,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals
+134,2019,Mumbai,Mumbai Indians,Chennai Super Kings,Mumbai Indians
+135,2019,Delhi,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad
+136,2019,Bengaluru,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders
+137,2019,Chennai,Chennai Super Kings,Kings XI Punjab,Chennai Super Kings
+138,2019,Hyderabad,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians
+139,2019,Bengaluru,Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals
+140,2019,Jaipur,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders
+141,2019,Chandigarh,Sunrisers Hyderabad,Kings XI Punjab,Kings XI Punjab
+142,2019,Chennai,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings
+143,2019,Mumbai,Kings XI Punjab,Mumbai Indians,Mumbai Indians
+144,2019,Jaipur,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings
+145,2019,Kolkata,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals
+146,2019,Mumbai,Mumbai Indians,Rajasthan Royals,Rajasthan Royals
+147,2019,Chandigarh,Kings XI Punjab,Royal Challengers Bangalore,Royal Challengers Bangalore
+148,2019,Kolkata,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings
+149,2019,Hyderabad,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals
+150,2019,Mumbai,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians
+151,2019,Chandigarh,Kings XI Punjab,Rajasthan Royals,Kings XI Punjab
+152,2019,Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad
+153,2019,Delhi,Mumbai Indians,Delhi Capitals,Mumbai Indians
+154,2019,Kolkata,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore
+155,2019,Jaipur,Mumbai Indians,Rajasthan Royals,Rajasthan Royals
+156,2019,Delhi,Kings XI Punjab,Delhi Capitals,Delhi Capitals
+157,2019,Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad
+158,2019,Bengaluru,Royal Challengers Bangalore,Chennai Super Kings,Royal Challengers Bangalore
+159,2019,Jaipur,Rajasthan Royals,Delhi Capitals,Delhi Capitals
+160,2019,Chennai,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings
+161,2019,Bengaluru,Royal Challengers Bangalore,Kings XI Punjab,Royal Challengers Bangalore
+162,2019,Kolkata,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals
+163,2019,Chennai,Mumbai Indians,Chennai Super Kings,Mumbai Indians
+164,2019,Jaipur,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals
+165,2019,Delhi,Delhi Capitals,Royal Challengers Bangalore,Delhi Capitals
+166,2019,Kolkata,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders
+167,2019,Hyderabad,Sunrisers Hyderabad,Kings XI Punjab,Sunrisers Hyderabad
+168,2019,Bengaluru,Royal Challengers Bangalore,Rajasthan Royals,No Result
+169,2019,Chennai,Chennai Super Kings,Delhi Capitals,Chennai Super Kings
+170,2019,Mumbai,Mumbai Indians,Sunrisers Hyderabad,No Result
+171,2019,Chandigarh,Kings XI Punjab,Kolkata Knight Riders,Kolkata Knight Riders
+172,2019,Delhi,Rajasthan Royals,Delhi Capitals,Delhi Capitals
+173,2019,Bengaluru,Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore
+174,2019,Chandigarh,Chennai Super Kings,Kings XI Punjab,Kings XI Punjab
+175,2019,Mumbai,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians
+176,2019,Chennai,Chennai Super Kings,Mumbai Indians,Mumbai Indians
+177,2019,Visakhapatnam,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals
+178,2019,Visakhapatnam,Delhi Capitals,Chennai Super Kings,Chennai Super Kings
+179,2019,Hyderabad,Mumbai Indians,Chennai Super Kings,Mumbai Indians
+180,2020/21,Abu Dhabi,Mumbai Indians,Chennai Super Kings,Chennai Super Kings
+181,2020/21,Unknown,Delhi Capitals,Kings XI Punjab,No Result
+182,2020/21,Abu Dhabi,Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore
+183,2020/21,Unknown,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad
+184,2020/21,Unknown,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals
+185,2020/21,Abu Dhabi,Kolkata Knight Riders,Delhi Capitals,Kolkata Knight Riders
+186,2020/21,Unknown,Kings XI Punjab,Sunrisers Hyderabad,Kings XI Punjab
+187,2020/21,Abu Dhabi,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians
+188,2020/21,Unknown,Delhi Capitals,Rajasthan Royals,Delhi Capitals
+189,2020/21,Abu Dhabi,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders
+190,2020/21,Unknown,Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad
+191,2020/21,Abu Dhabi,Mumbai Indians,Kings XI Punjab,Mumbai Indians
+192,2020/21,Unknown,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders
+193,2020/21,Abu Dhabi,Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals
+194,2020/21,Abu Dhabi,Kings XI Punjab,Chennai Super Kings,Chennai Super Kings
+195,2020/21,Unknown,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals
+196,2020/21,Abu Dhabi,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians
+197,2020/21,Unknown,Chennai Super Kings,Delhi Capitals,Delhi Capitals
+198,2020/21,Unknown,Kings XI Punjab,Royal Challengers Bangalore,Kings XI Punjab
+199,2020/21,Abu Dhabi,Mumbai Indians,Rajasthan Royals,Mumbai Indians
+200,2020/21,Abu Dhabi,Kolkata Knight Riders,Sunrisers Hyderabad,No Result
+201,2020/21,Unknown,Kings XI Punjab,Chennai Super Kings,Chennai Super Kings
+202,2020/21,Abu Dhabi,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore
+203,2020/21,Unknown,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals
+204,2020/21,Unknown,Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad
+205,2020/21,Unknown,Mumbai Indians,Kings XI Punjab,No Result
+206,2020/21,Unknown,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad
+207,2020/21,Unknown,Delhi Capitals,Royal Challengers Bangalore,Delhi Capitals
+208,2020/21,Unknown,Kolkata Knight Riders,Kings XI Punjab,Kings XI Punjab
+209,2020/21,Unknown,Chennai Super Kings,Mumbai Indians,Mumbai Indians
+210,2020/21,Unknown,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore
+211,2020/21,Abu Dhabi,Kolkata Knight Riders,Kings XI Punjab,Kolkata Knight Riders
+212,2020/21,Unknown,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad
+213,2020/21,Unknown,Royal Challengers Bangalore,Chennai Super Kings,Royal Challengers Bangalore
+214,2020/21,Abu Dhabi,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians
+215,2020/21,Unknown,Kings XI Punjab,Rajasthan Royals,Rajasthan Royals
+216,2020/21,Unknown,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings
+217,2020/21,Abu Dhabi,Delhi Capitals,Mumbai Indians,Mumbai Indians
+218,2020/21,Unknown,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders
+219,2020/21,Unknown,Royal Challengers Bangalore,Kings XI Punjab,Kings XI Punjab
+220,2020/21,Abu Dhabi,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad
+221,2020/21,Abu Dhabi,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals
+222,2020/21,Unknown,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore
+223,2020/21,Unknown,Delhi Capitals,Mumbai Indians,Mumbai Indians
+224,2020/21,Unknown,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings
+225,2020/21,Abu Dhabi,Kings XI Punjab,Rajasthan Royals,Rajasthan Royals
+226,2020/21,Unknown,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians
+227,2020/21,Unknown,Delhi Capitals,Chennai Super Kings,Delhi Capitals
+228,2020/21,Unknown,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore
+229,2020/21,Abu Dhabi,Mumbai Indians,Rajasthan Royals,Rajasthan Royals
+230,2020/21,Unknown,Sunrisers Hyderabad,Kings XI Punjab,Sunrisers Hyderabad
+231,2020/21,Unknown,Delhi Capitals,Rajasthan Royals,Delhi Capitals
+232,2020/21,Unknown,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings
+233,2020/21,Abu Dhabi,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders
+234,2020/21,Unknown,Delhi Capitals,Kings XI Punjab,Kings XI Punjab
+235,2020/21,Unknown,Royal Challengers Bangalore,Mumbai Indians,No Result
+236,2020/21,Unknown,Mumbai Indians,Delhi Capitals,Mumbai Indians
+237,2020/21,Abu Dhabi,Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad
+238,2020/21,Abu Dhabi,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals
+239,2020/21,Unknown,Delhi Capitals,Mumbai Indians,Mumbai Indians
+240,2021,Chennai,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore
+241,2021,Mumbai,Chennai Super Kings,Delhi Capitals,Delhi Capitals
+242,2021,Chennai,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders
+243,2021,Mumbai,Punjab Kings,Rajasthan Royals,Punjab Kings
+244,2021,Chennai,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians
+245,2021,Chennai,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore
+246,2021,Mumbai,Delhi Capitals,Rajasthan Royals,Rajasthan Royals
+247,2021,Mumbai,Punjab Kings,Chennai Super Kings,Chennai Super Kings
+248,2021,Chennai,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians
+249,2021,Chennai,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore
+250,2021,Mumbai,Punjab Kings,Delhi Capitals,Delhi Capitals
+251,2021,Mumbai,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings
+252,2021,Chennai,Mumbai Indians,Delhi Capitals,Delhi Capitals
+253,2021,Chennai,Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad
+254,2021,Mumbai,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings
+255,2021,Mumbai,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore
+256,2021,Chennai,Mumbai Indians,Punjab Kings,Punjab Kings
+257,2021,Mumbai,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals
+258,2021,Mumbai,Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings
+259,2021,Chennai,Delhi Capitals,Sunrisers Hyderabad,No Result
+260,2021,Ahmedabad,Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders
+261,2021,Ahmedabad,Royal Challengers Bangalore,Delhi Capitals,Royal Challengers Bangalore
+262,2021,Delhi,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings
+263,2021,Delhi,Rajasthan Royals,Mumbai Indians,Mumbai Indians
+264,2021,Ahmedabad,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals
+265,2021,Ahmedabad,Punjab Kings,Royal Challengers Bangalore,Punjab Kings
+266,2021,Delhi,Chennai Super Kings,Mumbai Indians,Mumbai Indians
+267,2021,Delhi,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals
+268,2021,Ahmedabad,Punjab Kings,Delhi Capitals,Delhi Capitals
+269,2021,Abu Dhabi,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders
+270,2021,Abu Dhabi,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians
+271,2021,Abu Dhabi,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals
+272,2021,Sharjah,Royal Challengers Bangalore,Punjab Kings,Royal Challengers Bangalore
+273,2021,Sharjah,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings
+274,2021,Sharjah,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders
+275,2021,Sharjah,Rajasthan Royals,Mumbai Indians,Mumbai Indians
+276,2021,Dubai,Chennai Super Kings,Punjab Kings,Punjab Kings
+277,2021,Abu Dhabi,Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad
+278,2021,Abu Dhabi,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders
+279,2021,Abu Dhabi,Delhi Capitals,Rajasthan Royals,Delhi Capitals
+280,2021,Abu Dhabi,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings
+281,2021,Abu Dhabi,Punjab Kings,Mumbai Indians,Mumbai Indians
+282,2021,Dubai,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad
+283,2021,Dubai,Delhi Capitals,Royal Challengers Bangalore,Royal Challengers Bangalore
+284,2021,Dubai,Kolkata Knight Riders,Punjab Kings,Punjab Kings
+285,2021,Dubai,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore
+286,2021,Dubai,Chennai Super Kings,Mumbai Indians,Chennai Super Kings
+287,2021,Dubai,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals
+288,2021,Sharjah,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders
+289,2021,Sharjah,Punjab Kings,Sunrisers Hyderabad,Punjab Kings
+290,2021,Dubai,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore
+291,2021,Dubai,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders
+292,2021,Dubai,Chennai Super Kings,Delhi Capitals,Delhi Capitals
+293,2021,Dubai,Rajasthan Royals,Punjab Kings,Rajasthan Royals
+294,2021,Sharjah,Mumbai Indians,Delhi Capitals,Delhi Capitals
+295,2021,Sharjah,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings
+296,2021,Dubai,Delhi Capitals,Chennai Super Kings,Chennai Super Kings
+297,2021,Sharjah,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders
+298,2021,Sharjah,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders
+299,2021,Dubai,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings
+300,2022,Mumbai,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders
+301,2022,Mumbai,Mumbai Indians,Delhi Capitals,Delhi Capitals
+302,2022,Mumbai,Royal Challengers Bangalore,Punjab Kings,Punjab Kings
+303,2022,Mumbai,Lucknow Super Giants,Gujarat Titans,Gujarat Titans
+304,2022,Pune,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals
+305,2022,Mumbai,Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore
+306,2022,Mumbai,Chennai Super Kings,Lucknow Super Giants,Lucknow Super Giants
+307,2022,Mumbai,Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders
+308,2022,Mumbai,Rajasthan Royals,Mumbai Indians,Rajasthan Royals
+309,2022,Pune,Gujarat Titans,Delhi Capitals,Gujarat Titans
+310,2022,Mumbai,Punjab Kings,Chennai Super Kings,Punjab Kings
+311,2022,Mumbai,Lucknow Super Giants,Sunrisers Hyderabad,Lucknow Super Giants
+312,2022,Mumbai,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore
+313,2022,Pune,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders
+314,2022,Mumbai,Delhi Capitals,Lucknow Super Giants,Lucknow Super Giants
+315,2022,Mumbai,Punjab Kings,Gujarat Titans,Gujarat Titans
+316,2022,Mumbai,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad
+317,2022,Pune,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore
+318,2022,Mumbai,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals
+319,2022,Mumbai,Rajasthan Royals,Lucknow Super Giants,Rajasthan Royals
+320,2022,Mumbai,Gujarat Titans,Sunrisers Hyderabad,Sunrisers Hyderabad
+321,2022,Mumbai,Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings
+322,2022,Pune,Punjab Kings,Mumbai Indians,Punjab Kings
+323,2022,Mumbai,Gujarat Titans,Rajasthan Royals,Gujarat Titans
+324,2022,Mumbai,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad
+325,2022,Mumbai,Lucknow Super Giants,Mumbai Indians,Lucknow Super Giants
+326,2022,Mumbai,Royal Challengers Bangalore,Delhi Capitals,Royal Challengers Bangalore
+327,2022,Mumbai,Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad
+328,2022,Pune,Chennai Super Kings,Gujarat Titans,Gujarat Titans
+329,2022,Mumbai,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals
+330,2022,Mumbai,Royal Challengers Bangalore,Lucknow Super Giants,Royal Challengers Bangalore
+331,2022,Mumbai,Punjab Kings,Delhi Capitals,Delhi Capitals
+332,2022,Navi Mumbai,Mumbai Indians,Chennai Super Kings,Chennai Super Kings
+333,2022,Mumbai,Rajasthan Royals,Delhi Capitals,Rajasthan Royals
+334,2022,Navi Mumbai,Gujarat Titans,Kolkata Knight Riders,Gujarat Titans
+335,2022,Mumbai,Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad
+336,2022,Mumbai,Lucknow Super Giants,Mumbai Indians,Lucknow Super Giants
+337,2022,Mumbai,Punjab Kings,Chennai Super Kings,Punjab Kings
+338,2022,Pune,Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals
+339,2022,Mumbai,Sunrisers Hyderabad,Gujarat Titans,Gujarat Titans
+340,2022,Mumbai,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals
+341,2022,Pune,Lucknow Super Giants,Punjab Kings,Lucknow Super Giants
+342,2022,Mumbai,Royal Challengers Bangalore,Gujarat Titans,Gujarat Titans
+343,2022,Navi Mumbai,Rajasthan Royals,Mumbai Indians,Mumbai Indians
+344,2022,Mumbai,Lucknow Super Giants,Delhi Capitals,Lucknow Super Giants
+345,2022,Pune,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings
+346,2022,Mumbai,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders
+347,2022,Navi Mumbai,Gujarat Titans,Punjab Kings,Punjab Kings
+348,2022,Pune,Royal Challengers Bangalore,Chennai Super Kings,Royal Challengers Bangalore
+349,2022,Mumbai,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals
+350,2022,Mumbai,Mumbai Indians,Gujarat Titans,Mumbai Indians
+351,2022,Mumbai,Punjab Kings,Rajasthan Royals,Rajasthan Royals
+352,2022,Pune,Lucknow Super Giants,Kolkata Knight Riders,Lucknow Super Giants
+353,2022,Mumbai,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore
+354,2022,Navi Mumbai,Chennai Super Kings,Delhi Capitals,Chennai Super Kings
+355,2022,Navi Mumbai,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders
+356,2022,Pune,Gujarat Titans,Lucknow Super Giants,Gujarat Titans
+357,2022,Navi Mumbai,Rajasthan Royals,Delhi Capitals,Delhi Capitals
+358,2022,Mumbai,Chennai Super Kings,Mumbai Indians,Mumbai Indians
+359,2022,Mumbai,Punjab Kings,Royal Challengers Bangalore,Punjab Kings
+360,2022,Pune,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders
+361,2022,Mumbai,Chennai Super Kings,Gujarat Titans,Gujarat Titans
+362,2022,Mumbai,Rajasthan Royals,Lucknow Super Giants,Rajasthan Royals
+363,2022,Navi Mumbai,Delhi Capitals,Punjab Kings,Delhi Capitals
+364,2022,Mumbai,Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad
+365,2022,Navi Mumbai,Lucknow Super Giants,Kolkata Knight Riders,Lucknow Super Giants
+366,2022,Mumbai,Gujarat Titans,Royal Challengers Bangalore,Royal Challengers Bangalore
+367,2022,Mumbai,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals
+368,2022,Mumbai,Delhi Capitals,Mumbai Indians,Mumbai Indians
+369,2022,Mumbai,Sunrisers Hyderabad,Punjab Kings,Punjab Kings
+370,2022,Kolkata,Rajasthan Royals,Gujarat Titans,Gujarat Titans
+371,2022,Kolkata,Royal Challengers Bangalore,Lucknow Super Giants,Royal Challengers Bangalore
+372,2022,Ahmedabad,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals
+373,2022,Ahmedabad,Rajasthan Royals,Gujarat Titans,Gujarat Titans
+374,2023,Ahmedabad,Chennai Super Kings,Gujarat Titans,Gujarat Titans
+375,2023,Chandigarh,Punjab Kings,Kolkata Knight Riders,Punjab Kings
+376,2023,Lucknow,Lucknow Super Giants,Delhi Capitals,Lucknow Super Giants
+377,2023,Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals
+378,2023,Bengaluru,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore
+379,2023,Chennai,Chennai Super Kings,Lucknow Super Giants,Chennai Super Kings
+380,2023,Delhi,Delhi Capitals,Gujarat Titans,Gujarat Titans
+381,2023,Guwahati,Punjab Kings,Rajasthan Royals,Punjab Kings
+382,2023,Kolkata,Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders
+383,2023,Lucknow,Sunrisers Hyderabad,Lucknow Super Giants,Lucknow Super Giants
+384,2023,Guwahati,Rajasthan Royals,Delhi Capitals,Rajasthan Royals
+385,2023,Mumbai,Mumbai Indians,Chennai Super Kings,Chennai Super Kings
+386,2023,Ahmedabad,Gujarat Titans,Kolkata Knight Riders,Kolkata Knight Riders
+387,2023,Hyderabad,Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad
+388,2023,Bengaluru,Royal Challengers Bangalore,Lucknow Super Giants,Lucknow Super Giants
+389,2023,Delhi,Delhi Capitals,Mumbai Indians,Mumbai Indians
+390,2023,Chennai,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals
+391,2023,Chandigarh,Punjab Kings,Gujarat Titans,Gujarat Titans
+392,2023,Kolkata,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad
+393,2023,Bengaluru,Royal Challengers Bangalore,Delhi Capitals,Royal Challengers Bangalore
+394,2023,Lucknow,Lucknow Super Giants,Punjab Kings,Punjab Kings
+395,2023,Mumbai,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians
+396,2023,Ahmedabad,Gujarat Titans,Rajasthan Royals,Rajasthan Royals
+397,2023,Bengaluru,Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings
+398,2023,Hyderabad,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians
+399,2023,Jaipur,Lucknow Super Giants,Rajasthan Royals,Lucknow Super Giants
+400,2023,Chandigarh,Royal Challengers Bangalore,Punjab Kings,Royal Challengers Bangalore
+401,2023,Delhi,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals
+402,2023,Chennai,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings
+403,2023,Lucknow,Gujarat Titans,Lucknow Super Giants,Gujarat Titans
+404,2023,Mumbai,Punjab Kings,Mumbai Indians,Punjab Kings
+405,2023,Bengaluru,Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore
+406,2023,Kolkata,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings
+407,2023,Hyderabad,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals
+408,2023,Ahmedabad,Gujarat Titans,Mumbai Indians,Gujarat Titans
+409,2023,Bengaluru,Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders
+410,2023,Jaipur,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals
+411,2023,Chandigarh,Lucknow Super Giants,Punjab Kings,Lucknow Super Giants
+412,2023,Kolkata,Kolkata Knight Riders,Gujarat Titans,Gujarat Titans
+413,2023,Delhi,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad
+414,2023,Chennai,Chennai Super Kings,Punjab Kings,Punjab Kings
+415,2023,Mumbai,Rajasthan Royals,Mumbai Indians,Mumbai Indians
+416,2023,Lucknow,Royal Challengers Bangalore,Lucknow Super Giants,Royal Challengers Bangalore
+417,2023,Ahmedabad,Delhi Capitals,Gujarat Titans,Delhi Capitals
+418,2023,Lucknow,Lucknow Super Giants,Chennai Super Kings,No Result
+419,2023,Chandigarh,Punjab Kings,Mumbai Indians,Mumbai Indians
+420,2023,Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders
+421,2023,Jaipur,Rajasthan Royals,Gujarat Titans,Gujarat Titans
+422,2023,Chennai,Mumbai Indians,Chennai Super Kings,Chennai Super Kings
+423,2023,Delhi,Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals
+424,2023,Ahmedabad,Gujarat Titans,Lucknow Super Giants,Gujarat Titans
+425,2023,Jaipur,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad
+426,2023,Kolkata,Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders
+427,2023,Mumbai,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians
+428,2023,Chennai,Chennai Super Kings,Delhi Capitals,Chennai Super Kings
+429,2023,Kolkata,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals
+430,2023,Mumbai,Mumbai Indians,Gujarat Titans,Mumbai Indians
+431,2023,Hyderabad,Sunrisers Hyderabad,Lucknow Super Giants,Lucknow Super Giants
+432,2023,Delhi,Punjab Kings,Delhi Capitals,Punjab Kings
+433,2023,Jaipur,Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore
+434,2023,Chennai,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders
+435,2023,Ahmedabad,Gujarat Titans,Sunrisers Hyderabad,Gujarat Titans
+436,2023,Lucknow,Lucknow Super Giants,Mumbai Indians,Lucknow Super Giants
+437,2023,Dharamsala,Delhi Capitals,Punjab Kings,Delhi Capitals
+438,2023,Hyderabad,Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore
+439,2023,Dharamsala,Punjab Kings,Rajasthan Royals,Rajasthan Royals
+440,2023,Delhi,Chennai Super Kings,Delhi Capitals,Chennai Super Kings
+441,2023,Kolkata,Lucknow Super Giants,Kolkata Knight Riders,Lucknow Super Giants
+442,2023,Mumbai,Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians
+443,2023,Bengaluru,Royal Challengers Bangalore,Gujarat Titans,Gujarat Titans
+444,2023,Chennai,Chennai Super Kings,Gujarat Titans,Chennai Super Kings
+445,2023,Chennai,Mumbai Indians,Lucknow Super Giants,Mumbai Indians
+446,2023,Ahmedabad,Gujarat Titans,Mumbai Indians,Gujarat Titans
+447,2023,Ahmedabad,Gujarat Titans,Chennai Super Kings,Chennai Super Kings
+448,2024,Chennai,Royal Challengers Bengaluru,Chennai Super Kings,Chennai Super Kings
+449,2024,Mohali,Delhi Capitals,Punjab Kings,Punjab Kings
+450,2024,Kolkata,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders
+451,2024,Jaipur,Rajasthan Royals,Lucknow Super Giants,Rajasthan Royals
+452,2024,Ahmedabad,Gujarat Titans,Mumbai Indians,Gujarat Titans
+453,2024,Bengaluru,Punjab Kings,Royal Challengers Bengaluru,Royal Challengers Bengaluru
+454,2024,Chennai,Chennai Super Kings,Gujarat Titans,Chennai Super Kings
+455,2024,Hyderabad,Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad
+456,2024,Jaipur,Rajasthan Royals,Delhi Capitals,Rajasthan Royals
+457,2024,Bengaluru,Royal Challengers Bengaluru,Kolkata Knight Riders,Kolkata Knight Riders
+458,2024,Lucknow,Lucknow Super Giants,Punjab Kings,Lucknow Super Giants
+459,2024,Ahmedabad,Sunrisers Hyderabad,Gujarat Titans,Gujarat Titans
+460,2024,Visakhapatnam,Delhi Capitals,Chennai Super Kings,Delhi Capitals
+461,2024,Mumbai,Mumbai Indians,Rajasthan Royals,Rajasthan Royals
+462,2024,Bengaluru,Lucknow Super Giants,Royal Challengers Bengaluru,Lucknow Super Giants
+463,2024,Visakhapatnam,Kolkata Knight Riders,Delhi Capitals,Kolkata Knight Riders
+464,2024,Ahmedabad,Gujarat Titans,Punjab Kings,Punjab Kings
+465,2024,Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad
+466,2024,Jaipur,Royal Challengers Bengaluru,Rajasthan Royals,Rajasthan Royals
+467,2024,Mumbai,Mumbai Indians,Delhi Capitals,Mumbai Indians
+468,2024,Lucknow,Lucknow Super Giants,Gujarat Titans,Lucknow Super Giants
+469,2024,Chennai,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings
+470,2024,Mohali,Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad
+471,2024,Jaipur,Rajasthan Royals,Gujarat Titans,Gujarat Titans
+472,2024,Mumbai,Royal Challengers Bengaluru,Mumbai Indians,Mumbai Indians
+473,2024,Lucknow,Lucknow Super Giants,Delhi Capitals,Delhi Capitals
+474,2024,Mohali,Punjab Kings,Rajasthan Royals,Rajasthan Royals
+475,2024,Kolkata,Lucknow Super Giants,Kolkata Knight Riders,Kolkata Knight Riders
+476,2024,Mumbai,Chennai Super Kings,Mumbai Indians,Chennai Super Kings
+477,2024,Bengaluru,Sunrisers Hyderabad,Royal Challengers Bengaluru,Sunrisers Hyderabad
+478,2024,Kolkata,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals
+479,2024,Ahmedabad,Gujarat Titans,Delhi Capitals,Delhi Capitals
+480,2024,Mohali,Mumbai Indians,Punjab Kings,Mumbai Indians
+481,2024,Lucknow,Chennai Super Kings,Lucknow Super Giants,Lucknow Super Giants
+482,2024,Delhi,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad
+483,2024,Kolkata,Kolkata Knight Riders,Royal Challengers Bengaluru,Kolkata Knight Riders
+484,2024,Mohali,Punjab Kings,Gujarat Titans,Gujarat Titans
+485,2024,Jaipur,Mumbai Indians,Rajasthan Royals,Rajasthan Royals
+486,2024,Chennai,Chennai Super Kings,Lucknow Super Giants,Lucknow Super Giants
+487,2024,Delhi,Delhi Capitals,Gujarat Titans,Delhi Capitals
+488,2024,Hyderabad,Royal Challengers Bengaluru,Sunrisers Hyderabad,Royal Challengers Bengaluru
+489,2024,Kolkata,Kolkata Knight Riders,Punjab Kings,Punjab Kings
+490,2024,Delhi,Delhi Capitals,Mumbai Indians,Delhi Capitals
+491,2024,Lucknow,Lucknow Super Giants,Rajasthan Royals,Rajasthan Royals
+492,2024,Ahmedabad,Gujarat Titans,Royal Challengers Bengaluru,Royal Challengers Bengaluru
+493,2024,Chennai,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings
+494,2024,Kolkata,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders
+495,2024,Lucknow,Mumbai Indians,Lucknow Super Giants,Lucknow Super Giants
+496,2024,Chennai,Chennai Super Kings,Punjab Kings,Punjab Kings
+497,2024,Hyderabad,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad
+498,2024,Mumbai,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders
+499,2024,Bengaluru,Gujarat Titans,Royal Challengers Bengaluru,Royal Challengers Bengaluru
+500,2024,Dharamsala,Chennai Super Kings,Punjab Kings,Chennai Super Kings
+501,2024,Lucknow,Kolkata Knight Riders,Lucknow Super Giants,Kolkata Knight Riders
+502,2024,Mumbai,Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians
+503,2024,Delhi,Delhi Capitals,Rajasthan Royals,Delhi Capitals
+504,2024,Hyderabad,Lucknow Super Giants,Sunrisers Hyderabad,Sunrisers Hyderabad
+505,2024,Dharamsala,Royal Challengers Bengaluru,Punjab Kings,Royal Challengers Bengaluru
+506,2024,Ahmedabad,Gujarat Titans,Chennai Super Kings,Gujarat Titans
+507,2024,Kolkata,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders
+508,2024,Chennai,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings
+509,2024,Bengaluru,Royal Challengers Bengaluru,Delhi Capitals,Royal Challengers Bengaluru
+510,2024,Delhi,Delhi Capitals,Lucknow Super Giants,Delhi Capitals
+511,2024,Guwahati,Rajasthan Royals,Punjab Kings,Punjab Kings
+512,2024,Mumbai,Lucknow Super Giants,Mumbai Indians,Lucknow Super Giants
+513,2024,Bengaluru,Royal Challengers Bengaluru,Chennai Super Kings,Royal Challengers Bengaluru
+514,2024,Hyderabad,Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad
+515,2024,Ahmedabad,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders
+516,2024,Ahmedabad,Royal Challengers Bengaluru,Rajasthan Royals,Rajasthan Royals
+517,2024,Chennai,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad
+518,2024,Chennai,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders
+519,2025,Kolkata,Kolkata Knight Riders,Royal Challengers Bengaluru,Royal Challengers Bengaluru
+520,2025,Hyderabad,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad
+521,2025,Chennai,Mumbai Indians,Chennai Super Kings,Chennai Super Kings
+522,2025,Visakhapatnam,Lucknow Super Giants,Delhi Capitals,Delhi Capitals
+523,2025,Ahmedabad,Punjab Kings,Gujarat Titans,Punjab Kings
+524,2025,Guwahati,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders
+525,2025,Hyderabad,Sunrisers Hyderabad,Lucknow Super Giants,Lucknow Super Giants
+526,2025,Chennai,Royal Challengers Bengaluru,Chennai Super Kings,Royal Challengers Bengaluru
+527,2025,Ahmedabad,Gujarat Titans,Mumbai Indians,Gujarat Titans
+528,2025,Visakhapatnam,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals
+529,2025,Guwahati,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals
+530,2025,Mumbai,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians
+531,2025,Lucknow,Lucknow Super Giants,Punjab Kings,Punjab Kings
+532,2025,Bengaluru,Royal Challengers Bengaluru,Gujarat Titans,Gujarat Titans
+533,2025,Kolkata,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders
+534,2025,Lucknow,Lucknow Super Giants,Mumbai Indians,Lucknow Super Giants
+535,2025,Chennai,Delhi Capitals,Chennai Super Kings,Delhi Capitals
+536,2025,Mohali,Rajasthan Royals,Punjab Kings,Rajasthan Royals
+537,2025,Kolkata,Lucknow Super Giants,Kolkata Knight Riders,Lucknow Super Giants
+538,2025,Hyderabad,Sunrisers Hyderabad,Gujarat Titans,Gujarat Titans
+539,2025,Mumbai,Royal Challengers Bengaluru,Mumbai Indians,Royal Challengers Bengaluru
+540,2025,Mohali,Punjab Kings,Chennai Super Kings,Punjab Kings
+541,2025,Ahmedabad,Gujarat Titans,Rajasthan Royals,Gujarat Titans
+542,2025,Bengaluru,Royal Challengers Bengaluru,Delhi Capitals,Delhi Capitals
+543,2025,Chennai,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders
+544,2025,Lucknow,Gujarat Titans,Lucknow Super Giants,Lucknow Super Giants
+545,2025,Hyderabad,Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad
+546,2025,Jaipur,Rajasthan Royals,Royal Challengers Bengaluru,Royal Challengers Bengaluru
+547,2025,Delhi,Mumbai Indians,Delhi Capitals,Mumbai Indians
+548,2025,Lucknow,Lucknow Super Giants,Chennai Super Kings,Chennai Super Kings
+549,2025,Mohali,Punjab Kings,Kolkata Knight Riders,Punjab Kings
+550,2025,Delhi,Delhi Capitals,Rajasthan Royals,No Result
+551,2025,Mumbai,Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians
+552,2025,Bengaluru,Royal Challengers Bengaluru,Punjab Kings,Punjab Kings
+553,2025,Ahmedabad,Delhi Capitals,Gujarat Titans,Gujarat Titans
+554,2025,Jaipur,Lucknow Super Giants,Rajasthan Royals,Lucknow Super Giants
+555,2025,Mohali,Punjab Kings,Royal Challengers Bengaluru,Royal Challengers Bengaluru
+556,2025,Mumbai,Chennai Super Kings,Mumbai Indians,Mumbai Indians
+557,2025,Kolkata,Gujarat Titans,Kolkata Knight Riders,Gujarat Titans
+558,2025,Lucknow,Lucknow Super Giants,Delhi Capitals,Delhi Capitals
+559,2025,Hyderabad,Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians
+560,2025,Bengaluru,Royal Challengers Bengaluru,Rajasthan Royals,Royal Challengers Bengaluru
+561,2025,Chennai,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad
+562,2025,Kolkata,Punjab Kings,Kolkata Knight Riders,No Result
+563,2025,Mumbai,Mumbai Indians,Lucknow Super Giants,Mumbai Indians
+564,2025,Delhi,Delhi Capitals,Royal Challengers Bengaluru,Royal Challengers Bengaluru
+565,2025,Jaipur,Gujarat Titans,Rajasthan Royals,Rajasthan Royals
+566,2025,Delhi,Kolkata Knight Riders,Delhi Capitals,Kolkata Knight Riders
+567,2025,Chennai,Chennai Super Kings,Punjab Kings,Punjab Kings
+568,2025,Jaipur,Mumbai Indians,Rajasthan Royals,Mumbai Indians
+569,2025,Ahmedabad,Gujarat Titans,Sunrisers Hyderabad,Gujarat Titans
+570,2025,Bengaluru,Royal Challengers Bengaluru,Chennai Super Kings,Royal Challengers Bengaluru
+571,2025,Kolkata,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders
+572,2025,Dharamsala,Punjab Kings,Lucknow Super Giants,Punjab Kings
+573,2025,Hyderabad,Delhi Capitals,Sunrisers Hyderabad,No Result
+574,2025,Mumbai,Mumbai Indians,Gujarat Titans,Gujarat Titans
+575,2025,Kolkata,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings
+576,2025,Dharamsala,Punjab Kings,Delhi Capitals,No Result
+577,2025,Jaipur,Punjab Kings,Rajasthan Royals,Punjab Kings
+578,2025,Delhi,Delhi Capitals,Gujarat Titans,Gujarat Titans
+579,2025,Lucknow,Lucknow Super Giants,Sunrisers Hyderabad,Sunrisers Hyderabad
+580,2025,Delhi,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals
+581,2025,Mumbai,Mumbai Indians,Delhi Capitals,Mumbai Indians
+582,2025,Ahmedabad,Lucknow Super Giants,Gujarat Titans,Lucknow Super Giants
+583,2025,Lucknow,Sunrisers Hyderabad,Royal Challengers Bengaluru,Sunrisers Hyderabad
+584,2025,Ahmedabad,Chennai Super Kings,Gujarat Titans,Chennai Super Kings
+585,2025,Delhi,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad
+586,2025,Jaipur,Mumbai Indians,Punjab Kings,Punjab Kings
+587,2025,Lucknow,Lucknow Super Giants,Royal Challengers Bengaluru,Royal Challengers Bengaluru
+588,2025,New Chandigarh,Punjab Kings,Royal Challengers Bengaluru,Royal Challengers Bengaluru
+589,2025,New Chandigarh,Mumbai Indians,Gujarat Titans,Mumbai Indians
+590,2025,Ahmedabad,Mumbai Indians,Punjab Kings,Punjab Kings
+591,2025,Ahmedabad,Royal Challengers Bengaluru,Punjab Kings,Royal Challengers Bengaluru
+592,2025,Jaipur,Punjab Kings,Delhi Capitals,Delhi Capitals
+593,2026,Bengaluru,Sunrisers Hyderabad,Royal Challengers Bengaluru,Royal Challengers Bengaluru
+594,2026,Mumbai,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians
+595,2026,Guwahati,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals
+596,2026,New Chandigarh,Gujarat Titans,Punjab Kings,Punjab Kings
+597,2026,Lucknow,Lucknow Super Giants,Delhi Capitals,Delhi Capitals
+598,2026,Kolkata,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad
+599,2026,Chennai,Chennai Super Kings,Punjab Kings,Punjab Kings
+600,2026,Delhi,Mumbai Indians,Delhi Capitals,Delhi Capitals
+601,2026,Ahmedabad,Rajasthan Royals,Gujarat Titans,Rajasthan Royals
+602,2026,Hyderabad,Sunrisers Hyderabad,Lucknow Super Giants,Lucknow Super Giants
+603,2026,Bengaluru,Royal Challengers Bengaluru,Chennai Super Kings,Royal Challengers Bengaluru
+604,2026,Kolkata,Kolkata Knight Riders,Punjab Kings,No Result
+605,2026,Guwahati,Rajasthan Royals,Mumbai Indians,Rajasthan Royals
+606,2026,Delhi,Gujarat Titans,Delhi Capitals,Gujarat Titans
+607,2026,Kolkata,Kolkata Knight Riders,Lucknow Super Giants,Lucknow Super Giants
+608,2026,Guwahati,Royal Challengers Bengaluru,Rajasthan Royals,Rajasthan Royals
+609,2026,New Chandigarh,Sunrisers Hyderabad,Punjab Kings,Punjab Kings
+610,2026,Chennai,Chennai Super Kings,Delhi Capitals,Chennai Super Kings
+611,2026,Lucknow,Lucknow Super Giants,Gujarat Titans,Gujarat Titans
+612,2026,Mumbai,Royal Challengers Bengaluru,Mumbai Indians,Royal Challengers Bengaluru
+613,2026,Hyderabad,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad
+614,2026,Chennai,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings
+615,2026,Bengaluru,Lucknow Super Giants,Royal Challengers Bengaluru,Royal Challengers Bengaluru
+616,2026,Mumbai,Mumbai Indians,Punjab Kings,Punjab Kings
+617,2026,Ahmedabad,Kolkata Knight Riders,Gujarat Titans,Gujarat Titans
+618,2026,Bengaluru,Royal Challengers Bengaluru,Delhi Capitals,Delhi Capitals
+619,2026,Hyderabad,Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad
+620,2026,Kolkata,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders
+621,2026,New Chandigarh,Punjab Kings,Lucknow Super Giants,Punjab Kings
+622,2026,Ahmedabad,Mumbai Indians,Gujarat Titans,Mumbai Indians
+623,2026,Hyderabad,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad
+624,2026,Lucknow,Rajasthan Royals,Lucknow Super Giants,Rajasthan Royals
+625,2026,Mumbai,Chennai Super Kings,Mumbai Indians,Chennai Super Kings
+626,2026,Bengaluru,Gujarat Titans,Royal Challengers Bengaluru,Royal Challengers Bengaluru
+627,2026,Delhi,Delhi Capitals,Punjab Kings,Punjab Kings
+628,2026,Jaipur,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad
+629,2026,Chennai,Chennai Super Kings,Gujarat Titans,Gujarat Titans
+630,2026,Lucknow,Kolkata Knight Riders,Lucknow Super Giants,No Result
+631,2026,Delhi,Delhi Capitals,Royal Challengers Bengaluru,Royal Challengers Bengaluru
+632,2026,New Chandigarh,Punjab Kings,Rajasthan Royals,Rajasthan Royals
+633,2026,Mumbai,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad
+634,2026,Ahmedabad,Royal Challengers Bengaluru,Gujarat Titans,Gujarat Titans
+635,2026,Jaipur,Rajasthan Royals,Delhi Capitals,Delhi Capitals
+636,2026,Chennai,Mumbai Indians,Chennai Super Kings,Chennai Super Kings
+637,2026,Hyderabad,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders
+638,2026,Ahmedabad,Punjab Kings,Gujarat Titans,Gujarat Titans
+639,2026,Mumbai,Lucknow Super Giants,Mumbai Indians,Mumbai Indians
+640,2007/08,Bangalore,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders
+641,2007/08,Chandigarh,Kings XI Punjab,Chennai Super Kings,Chennai Super Kings
+642,2007/08,Delhi,Delhi Daredevils,Rajasthan Royals,Delhi Daredevils
+643,2007/08,Mumbai,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore
+644,2007/08,Kolkata,Kolkata Knight Riders,Deccan Chargers,Kolkata Knight Riders
+645,2007/08,Jaipur,Rajasthan Royals,Kings XI Punjab,Rajasthan Royals
+646,2007/08,Hyderabad,Deccan Chargers,Delhi Daredevils,Delhi Daredevils
+647,2007/08,Chennai,Chennai Super Kings,Mumbai Indians,Chennai Super Kings
+648,2007/08,Hyderabad,Deccan Chargers,Rajasthan Royals,Rajasthan Royals
+649,2007/08,Chandigarh,Kings XI Punjab,Mumbai Indians,Kings XI Punjab
+650,2007/08,Bangalore,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals
+651,2007/08,Chennai,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings
+652,2007/08,Mumbai,Mumbai Indians,Deccan Chargers,Deccan Chargers
+653,2007/08,Chandigarh,Kings XI Punjab,Delhi Daredevils,Kings XI Punjab
+654,2007/08,Bangalore,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings
+655,2007/08,Kolkata,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians
+656,2007/08,Delhi,Delhi Daredevils,Royal Challengers Bangalore,Delhi Daredevils
+657,2007/08,Hyderabad,Deccan Chargers,Kings XI Punjab,Kings XI Punjab
+658,2007/08,Jaipur,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals
+659,2007/08,Chennai,Chennai Super Kings,Delhi Daredevils,Delhi Daredevils
+660,2007/08,Hyderabad,Deccan Chargers,Royal Challengers Bangalore,Royal Challengers Bangalore
+661,2007/08,Chandigarh,Kings XI Punjab,Kolkata Knight Riders,Kings XI Punjab
+662,2007/08,Mumbai,Mumbai Indians,Delhi Daredevils,Mumbai Indians
+663,2007/08,Jaipur,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals
+664,2007/08,Bangalore,Royal Challengers Bangalore,Kings XI Punjab,Kings XI Punjab
+665,2007/08,Chennai,Chennai Super Kings,Deccan Chargers,Deccan Chargers
+666,2007/08,Mumbai,Mumbai Indians,Rajasthan Royals,Mumbai Indians
+667,2007/08,Delhi,Delhi Daredevils,Chennai Super Kings,Chennai Super Kings
+668,2007/08,Kolkata,Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders
+669,2007/08,Jaipur,Rajasthan Royals,Deccan Chargers,Rajasthan Royals
+670,2007/08,Bangalore,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians
+671,2007/08,Chennai,Chennai Super Kings,Kings XI Punjab,Chennai Super Kings
+672,2007/08,Hyderabad,Deccan Chargers,Kolkata Knight Riders,Kolkata Knight Riders
+673,2007/08,Jaipur,Rajasthan Royals,Delhi Daredevils,Rajasthan Royals
+674,2007/08,Chandigarh,Kings XI Punjab,Royal Challengers Bangalore,Kings XI Punjab
+675,2007/08,Kolkata,Kolkata Knight Riders,Delhi Daredevils,Kolkata Knight Riders
+676,2007/08,Mumbai,Mumbai Indians,Chennai Super Kings,Mumbai Indians
+677,2007/08,Chandigarh,Kings XI Punjab,Rajasthan Royals,Kings XI Punjab
+678,2007/08,Delhi,Delhi Daredevils,Deccan Chargers,Delhi Daredevils
+679,2007/08,Mumbai,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians
+680,2007/08,Delhi,Delhi Daredevils,Kings XI Punjab,Kings XI Punjab
+681,2007/08,Jaipur,Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals
+682,2007/08,Hyderabad,Deccan Chargers,Mumbai Indians,Mumbai Indians
+683,2007/08,Kolkata,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings
+684,2007/08,Bangalore,Royal Challengers Bangalore,Delhi Daredevils,Delhi Daredevils
+685,2007/08,Kolkata,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals
+686,2007/08,Mumbai,Mumbai Indians,Kings XI Punjab,Kings XI Punjab
+687,2007/08,Chennai,Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore
+688,2007/08,Chandigarh,Kings XI Punjab,Deccan Chargers,Kings XI Punjab
+689,2007/08,Delhi,Delhi Daredevils,Mumbai Indians,Delhi Daredevils
+690,2007/08,Chennai,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals
+691,2007/08,Bangalore,Royal Challengers Bangalore,Deccan Chargers,Royal Challengers Bangalore
+692,2007/08,Kolkata,Kolkata Knight Riders,Kings XI Punjab,Kolkata Knight Riders
+693,2007/08,Jaipur,Rajasthan Royals,Mumbai Indians,Rajasthan Royals
+694,2007/08,Hyderabad,Deccan Chargers,Chennai Super Kings,Chennai Super Kings
+695,2007/08,Mumbai,Delhi Daredevils,Rajasthan Royals,Rajasthan Royals
+696,2007/08,Mumbai,Chennai Super Kings,Kings XI Punjab,Chennai Super Kings
+697,2007/08,Mumbai,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals
+698,2009,Cape Town,Chennai Super Kings,Mumbai Indians,Mumbai Indians
+699,2009,Cape Town,Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore
+700,2009,Cape Town,Delhi Daredevils,Kings XI Punjab,Delhi Daredevils
+701,2009,Cape Town,Deccan Chargers,Kolkata Knight Riders,Deccan Chargers
+702,2009,Port Elizabeth,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings
+703,2009,Durban,Kings XI Punjab,Kolkata Knight Riders,Kolkata Knight Riders
+704,2009,Cape Town,Royal Challengers Bangalore,Deccan Chargers,Deccan Chargers
+705,2009,Durban,Chennai Super Kings,Delhi Daredevils,Delhi Daredevils
+706,2009,Cape Town,Kolkata Knight Riders,Rajasthan Royals,No Result
+707,2009,Durban,Royal Challengers Bangalore,Kings XI Punjab,Kings XI Punjab
+708,2009,Durban,Deccan Chargers,Mumbai Indians,Deccan Chargers
+709,2009,Port Elizabeth,Royal Challengers Bangalore,Delhi Daredevils,Delhi Daredevils
+710,2009,Cape Town,Kings XI Punjab,Rajasthan Royals,Kings XI Punjab
+711,2009,Durban,Chennai Super Kings,Deccan Chargers,Deccan Chargers
+712,2009,Port Elizabeth,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians
+713,2009,Centurion,Delhi Daredevils,Rajasthan Royals,Rajasthan Royals
+714,2009,Durban,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore
+715,2009,Durban,Kings XI Punjab,Mumbai Indians,Kings XI Punjab
+716,2009,Centurion,Deccan Chargers,Delhi Daredevils,Delhi Daredevils
+717,2009,Centurion,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings
+718,2009,East London,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians
+719,2009,Durban,Royal Challengers Bangalore,Kings XI Punjab,Royal Challengers Bangalore
+720,2009,Port Elizabeth,Deccan Chargers,Rajasthan Royals,Rajasthan Royals
+721,2009,Johannesburg,Chennai Super Kings,Delhi Daredevils,Chennai Super Kings
+722,2009,Port Elizabeth,Kings XI Punjab,Kolkata Knight Riders,Kings XI Punjab
+723,2009,Johannesburg,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore
+724,2009,East London,Chennai Super Kings,Deccan Chargers,Chennai Super Kings
+725,2009,Durban,Kings XI Punjab,Rajasthan Royals,Rajasthan Royals
+726,2009,Durban,Delhi Daredevils,Kolkata Knight Riders,Delhi Daredevils
+727,2009,Centurion,Deccan Chargers,Mumbai Indians,Deccan Chargers
+728,2009,Centurion,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals
+729,2009,Centurion,Chennai Super Kings,Kings XI Punjab,Chennai Super Kings
+730,2009,East London,Delhi Daredevils,Mumbai Indians,Delhi Daredevils
+731,2009,Kimberley,Deccan Chargers,Kings XI Punjab,Kings XI Punjab
+732,2009,Kimberley,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings
+733,2009,Port Elizabeth,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians
+734,2009,Johannesburg,Delhi Daredevils,Kolkata Knight Riders,Delhi Daredevils
+735,2009,Kimberley,Deccan Chargers,Rajasthan Royals,Deccan Chargers
+736,2009,Centurion,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore
+737,2009,Centurion,Kings XI Punjab,Mumbai Indians,Mumbai Indians
+738,2009,Durban,Deccan Chargers,Delhi Daredevils,Delhi Daredevils
+739,2009,Durban,Royal Challengers Bangalore,Chennai Super Kings,Royal Challengers Bangalore
+740,2009,Durban,Mumbai Indians,Rajasthan Royals,Rajasthan Royals
+741,2009,Bloemfontein,Delhi Daredevils,Kings XI Punjab,Kings XI Punjab
+742,2009,Port Elizabeth,Chennai Super Kings,Mumbai Indians,Chennai Super Kings
+743,2009,Johannesburg,Deccan Chargers,Kolkata Knight Riders,Deccan Chargers
+744,2009,Johannesburg,Deccan Chargers,Kings XI Punjab,Kings XI Punjab
+745,2009,Bloemfontein,Delhi Daredevils,Rajasthan Royals,Delhi Daredevils
+746,2009,Centurion,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders
+747,2009,Johannesburg,Royal Challengers Bangalore,Delhi Daredevils,Royal Challengers Bangalore
+748,2009,Durban,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders
+749,2009,Durban,Chennai Super Kings,Kings XI Punjab,Chennai Super Kings
+750,2009,Centurion,Delhi Daredevils,Mumbai Indians,Delhi Daredevils
+751,2009,Centurion,Royal Challengers Bangalore,Deccan Chargers,Royal Challengers Bangalore
+752,2009,Centurion,Delhi Daredevils,Deccan Chargers,Deccan Chargers
+753,2009,Johannesburg,Royal Challengers Bangalore,Chennai Super Kings,Royal Challengers Bangalore
+754,2009,Johannesburg,Royal Challengers Bangalore,Deccan Chargers,Deccan Chargers
+755,2009/10,Mumbai,Deccan Chargers,Kolkata Knight Riders,Kolkata Knight Riders
+756,2009/10,Mumbai,Mumbai Indians,Rajasthan Royals,Mumbai Indians
+757,2009/10,Chandigarh,Kings XI Punjab,Delhi Daredevils,Delhi Daredevils
+758,2009/10,Kolkata,Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders
+759,2009/10,Chennai,Chennai Super Kings,Deccan Chargers,Deccan Chargers
+760,2009/10,Ahmedabad,Rajasthan Royals,Delhi Daredevils,Delhi Daredevils
+761,2009/10,Bangalore,Royal Challengers Bangalore,Kings XI Punjab,Royal Challengers Bangalore
+762,2009/10,Kolkata,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings
+763,2009/10,Delhi,Delhi Daredevils,Mumbai Indians,Mumbai Indians
+764,2009/10,Bangalore,Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore
+765,2009/10,Delhi,Delhi Daredevils,Chennai Super Kings,Chennai Super Kings
+766,2009/10,Cuttack,Deccan Chargers,Kings XI Punjab,Deccan Chargers
+767,2009/10,Ahmedabad,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals
+768,2009/10,Mumbai,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore
+769,2009/10,Cuttack,Deccan Chargers,Delhi Daredevils,Deccan Chargers
+770,2009/10,Chennai,Chennai Super Kings,Kings XI Punjab,No Result
+771,2009/10,Mumbai,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians
+772,2009/10,Bangalore,Royal Challengers Bangalore,Chennai Super Kings,Royal Challengers Bangalore
+773,2009/10,Chandigarh,Kings XI Punjab,Rajasthan Royals,Rajasthan Royals
+774,2009/10,Mumbai,Chennai Super Kings,Mumbai Indians,Mumbai Indians
+775,2009/10,Ahmedabad,Rajasthan Royals,Deccan Chargers,Rajasthan Royals
+776,2009/10,Chandigarh,Kings XI Punjab,Kolkata Knight Riders,Kolkata Knight Riders
+777,2009/10,Bangalore,Royal Challengers Bangalore,Delhi Daredevils,Delhi Daredevils
+778,2009/10,Ahmedabad,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals
+779,2009/10,Mumbai,Deccan Chargers,Mumbai Indians,Mumbai Indians
+780,2009/10,Delhi,Delhi Daredevils,Kolkata Knight Riders,Delhi Daredevils
+781,2009/10,Mumbai,Mumbai Indians,Kings XI Punjab,Mumbai Indians
+782,2009/10,Chennai,Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings
+783,2009/10,Delhi,Delhi Daredevils,Rajasthan Royals,Delhi Daredevils
+784,2009/10,Kolkata,Kolkata Knight Riders,Deccan Chargers,Kolkata Knight Riders
+785,2009/10,Chandigarh,Kings XI Punjab,Royal Challengers Bangalore,Royal Challengers Bangalore
+786,2009/10,Chennai,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings
+787,2009/10,Mumbai,Mumbai Indians,Deccan Chargers,Mumbai Indians
+788,2009/10,Kolkata,Kolkata Knight Riders,Kings XI Punjab,Kings XI Punjab
+789,2009/10,Delhi,Delhi Daredevils,Royal Challengers Bangalore,Delhi Daredevils
+790,2009/10,Nagpur,Deccan Chargers,Rajasthan Royals,Rajasthan Royals
+791,2009/10,Chennai,Chennai Super Kings,Mumbai Indians,Chennai Super Kings
+792,2009/10,Jaipur,Rajasthan Royals,Kings XI Punjab,Rajasthan Royals
+793,2009/10,Kolkata,Kolkata Knight Riders,Delhi Daredevils,Kolkata Knight Riders
+794,2009/10,Bangalore,Royal Challengers Bangalore,Deccan Chargers,Deccan Chargers
+795,2009/10,Chandigarh,Kings XI Punjab,Mumbai Indians,Kings XI Punjab
+796,2009/10,Nagpur,Deccan Chargers,Chennai Super Kings,Deccan Chargers
+797,2009/10,Bangalore,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore
+798,2009/10,Delhi,Delhi Daredevils,Kings XI Punjab,Kings XI Punjab
+799,2009/10,Jaipur,Rajasthan Royals,Mumbai Indians,Mumbai Indians
+800,2009/10,Nagpur,Deccan Chargers,Royal Challengers Bangalore,Deccan Chargers
+801,2009/10,Mumbai,Mumbai Indians,Delhi Daredevils,Mumbai Indians
+802,2009/10,Chennai,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings
+803,2009/10,Jaipur,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore
+804,2009/10,Chennai,Chennai Super Kings,Delhi Daredevils,Delhi Daredevils
+805,2009/10,Dharamsala,Kings XI Punjab,Deccan Chargers,Deccan Chargers
+806,2009/10,Bangalore,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians
+807,2009/10,Kolkata,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders
+808,2009/10,Dharamsala,Kings XI Punjab,Chennai Super Kings,Chennai Super Kings
+809,2009/10,Delhi,Delhi Daredevils,Deccan Chargers,Deccan Chargers
+810,2009/10,Kolkata,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders
+811,2009/10,Mumbai,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians
+812,2009/10,Mumbai,Chennai Super Kings,Deccan Chargers,Chennai Super Kings
+813,2009/10,Mumbai,Royal Challengers Bangalore,Deccan Chargers,Royal Challengers Bangalore
+814,2009/10,Mumbai,Chennai Super Kings,Mumbai Indians,Chennai Super Kings
+815,2011,Chennai,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings
+816,2011,Hyderabad,Deccan Chargers,Rajasthan Royals,Rajasthan Royals
+817,2011,Kochi,Kochi Tuskers Kerala,Royal Challengers Bangalore,Royal Challengers Bangalore
+818,2011,Delhi,Delhi Daredevils,Mumbai Indians,Mumbai Indians
+819,2011,Mumbai,Pune Warriors,Kings XI Punjab,Pune Warriors
+820,2011,Kolkata,Kolkata Knight Riders,Deccan Chargers,Kolkata Knight Riders
+821,2011,Jaipur,Rajasthan Royals,Delhi Daredevils,Rajasthan Royals
+822,2011,Bangalore,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians
+823,2011,Chandigarh,Kings XI Punjab,Chennai Super Kings,Kings XI Punjab
+824,2011,Mumbai,Pune Warriors,Kochi Tuskers Kerala,Pune Warriors
+825,2011,Hyderabad,Deccan Chargers,Royal Challengers Bangalore,Deccan Chargers
+826,2011,Jaipur,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders
+827,2011,Mumbai,Mumbai Indians,Kochi Tuskers Kerala,Kochi Tuskers Kerala
+828,2011,Chennai,Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings
+829,2011,Hyderabad,Deccan Chargers,Kings XI Punjab,Kings XI Punjab
+830,2011,Mumbai,Pune Warriors,Delhi Daredevils,Delhi Daredevils
+831,2011,Kolkata,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders
+832,2011,Kochi,Kochi Tuskers Kerala,Chennai Super Kings,Kochi Tuskers Kerala
+833,2011,Delhi,Delhi Daredevils,Deccan Chargers,Deccan Chargers
+834,2011,Mumbai,Mumbai Indians,Pune Warriors,Mumbai Indians
+835,2011,Kolkata,Kolkata Knight Riders,Kochi Tuskers Kerala,Kochi Tuskers Kerala
+836,2011,Chandigarh,Kings XI Punjab,Rajasthan Royals,Kings XI Punjab
+837,2011,Mumbai,Mumbai Indians,Chennai Super Kings,Mumbai Indians
+838,2011,Kolkata,Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore
+839,2011,Delhi,Delhi Daredevils,Kings XI Punjab,Delhi Daredevils
+840,2011,Hyderabad,Deccan Chargers,Mumbai Indians,Mumbai Indians
+841,2011,Jaipur,Rajasthan Royals,Kochi Tuskers Kerala,Rajasthan Royals
+842,2011,Chennai,Chennai Super Kings,Pune Warriors,Chennai Super Kings
+843,2011,Delhi,Delhi Daredevils,Royal Challengers Bangalore,Royal Challengers Bangalore
+844,2011,Mumbai,Pune Warriors,Chennai Super Kings,Chennai Super Kings
+845,2011,Kochi,Kochi Tuskers Kerala,Deccan Chargers,Deccan Chargers
+846,2011,Delhi,Delhi Daredevils,Kolkata Knight Riders,Kolkata Knight Riders
+847,2011,Jaipur,Rajasthan Royals,Mumbai Indians,Rajasthan Royals
+848,2011,Bangalore,Royal Challengers Bangalore,Pune Warriors,Royal Challengers Bangalore
+849,2011,Kochi,Kochi Tuskers Kerala,Delhi Daredevils,Delhi Daredevils
+850,2011,Kolkata,Kolkata Knight Riders,Kings XI Punjab,Kolkata Knight Riders
+851,2011,Jaipur,Rajasthan Royals,Pune Warriors,Rajasthan Royals
+852,2011,Chennai,Chennai Super Kings,Deccan Chargers,Chennai Super Kings
+853,2011,Mumbai,Mumbai Indians,Kings XI Punjab,Mumbai Indians
+854,2011,Delhi,Delhi Daredevils,Kochi Tuskers Kerala,Kochi Tuskers Kerala
+855,2011,Hyderabad,Deccan Chargers,Kolkata Knight Riders,Kolkata Knight Riders
+856,2011,Chennai,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings
+857,2011,Mumbai,Pune Warriors,Mumbai Indians,Mumbai Indians
+858,2011,Kochi,Kochi Tuskers Kerala,Kolkata Knight Riders,Kochi Tuskers Kerala
+859,2011,Hyderabad,Deccan Chargers,Delhi Daredevils,Delhi Daredevils
+860,2011,Bangalore,Royal Challengers Bangalore,Kings XI Punjab,Royal Challengers Bangalore
+861,2011,Kolkata,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders
+862,2011,Mumbai,Mumbai Indians,Delhi Daredevils,Mumbai Indians
+863,2011,Bangalore,Royal Challengers Bangalore,Kochi Tuskers Kerala,Royal Challengers Bangalore
+864,2011,Chandigarh,Kings XI Punjab,Pune Warriors,Pune Warriors
+865,2011,Jaipur,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings
+866,2011,Hyderabad,Deccan Chargers,Pune Warriors,Pune Warriors
+867,2011,Chandigarh,Kings XI Punjab,Mumbai Indians,Kings XI Punjab
+868,2011,Jaipur,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore
+869,2011,Chennai,Chennai Super Kings,Delhi Daredevils,Chennai Super Kings
+870,2011,Indore,Kochi Tuskers Kerala,Kings XI Punjab,Kings XI Punjab
+871,2011,Bangalore,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore
+872,2011,Mumbai,Mumbai Indians,Deccan Chargers,Deccan Chargers
+873,2011,Dharamsala,Kings XI Punjab,Delhi Daredevils,Kings XI Punjab
+874,2011,Indore,Kochi Tuskers Kerala,Rajasthan Royals,Kochi Tuskers Kerala
+875,2011,Mumbai,Pune Warriors,Deccan Chargers,Deccan Chargers
+876,2011,Dharamsala,Kings XI Punjab,Royal Challengers Bangalore,Kings XI Punjab
+877,2011,Chennai,Chennai Super Kings,Kochi Tuskers Kerala,Chennai Super Kings
+878,2011,Mumbai,Pune Warriors,Kolkata Knight Riders,Kolkata Knight Riders
+879,2011,Mumbai,Mumbai Indians,Rajasthan Royals,Rajasthan Royals
+880,2011,Dharamsala,Kings XI Punjab,Deccan Chargers,Deccan Chargers
+881,2011,Delhi,Delhi Daredevils,Pune Warriors,No Result
+882,2011,Bangalore,Royal Challengers Bangalore,Chennai Super Kings,Royal Challengers Bangalore
+883,2011,Kolkata,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians
+884,2011,Mumbai,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings
+885,2011,Mumbai,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians
+886,2011,Chennai,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore
+887,2011,Chennai,Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings
+888,2012,Chennai,Chennai Super Kings,Mumbai Indians,Mumbai Indians
+889,2012,Kolkata,Kolkata Knight Riders,Delhi Daredevils,Delhi Daredevils
+890,2012,Mumbai,Mumbai Indians,Pune Warriors,Pune Warriors
+891,2012,Jaipur,Rajasthan Royals,Kings XI Punjab,Rajasthan Royals
+892,2012,Bangalore,Royal Challengers Bangalore,Delhi Daredevils,Royal Challengers Bangalore
+893,2012,Visakhapatnam,Deccan Chargers,Chennai Super Kings,Chennai Super Kings
+894,2012,Jaipur,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals
+895,2012,Pune,Pune Warriors,Kings XI Punjab,Pune Warriors
+896,2012,Visakhapatnam,Deccan Chargers,Mumbai Indians,Mumbai Indians
+897,2012,Bangalore,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders
+898,2012,Delhi,Delhi Daredevils,Chennai Super Kings,Delhi Daredevils
+899,2012,Mumbai,Mumbai Indians,Rajasthan Royals,Mumbai Indians
+900,2012,Chennai,Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings
+901,2012,Chandigarh,Kings XI Punjab,Pune Warriors,Kings XI Punjab
+902,2012,Kolkata,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders
+903,2012,Delhi,Delhi Daredevils,Deccan Chargers,Delhi Daredevils
+904,2012,Pune,Pune Warriors,Chennai Super Kings,Pune Warriors
+905,2012,Kolkata,Kolkata Knight Riders,Kings XI Punjab,Kings XI Punjab
+906,2012,Bangalore,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals
+907,2012,Mumbai,Mumbai Indians,Delhi Daredevils,Delhi Daredevils
+908,2012,Jaipur,Rajasthan Royals,Deccan Chargers,Rajasthan Royals
+909,2012,Bangalore,Royal Challengers Bangalore,Pune Warriors,Royal Challengers Bangalore
+910,2012,Chandigarh,Kings XI Punjab,Kolkata Knight Riders,Kolkata Knight Riders
+911,2012,Hyderabad,Deccan Chargers,Delhi Daredevils,Delhi Daredevils
+912,2012,Chennai,Chennai Super Kings,Pune Warriors,Chennai Super Kings
+913,2012,Chandigarh,Kings XI Punjab,Royal Challengers Bangalore,Royal Challengers Bangalore
+914,2012,Chennai,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings
+915,2012,Delhi,Delhi Daredevils,Pune Warriors,Pune Warriors
+916,2012,Mumbai,Mumbai Indians,Kings XI Punjab,Kings XI Punjab
+917,2012,Cuttack,Deccan Chargers,Kolkata Knight Riders,Kolkata Knight Riders
+918,2012,Jaipur,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore
+919,2012,Pune,Pune Warriors,Delhi Daredevils,Delhi Daredevils
+920,2012,Chandigarh,Kings XI Punjab,Mumbai Indians,Mumbai Indians
+921,2012,Pune,Pune Warriors,Deccan Chargers,Deccan Chargers
+922,2012,Delhi,Delhi Daredevils,Mumbai Indians,Delhi Daredevils
+923,2012,Chennai,Chennai Super Kings,Kings XI Punjab,Kings XI Punjab
+924,2012,Kolkata,Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders
+925,2012,Delhi,Delhi Daredevils,Rajasthan Royals,Delhi Daredevils
+926,2012,Mumbai,Mumbai Indians,Deccan Chargers,Mumbai Indians
+927,2012,Chennai,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders
+928,2012,Cuttack,Deccan Chargers,Pune Warriors,Deccan Chargers
+929,2012,Jaipur,Rajasthan Royals,Delhi Daredevils,Delhi Daredevils
+930,2012,Bangalore,Royal Challengers Bangalore,Kings XI Punjab,Kings XI Punjab
+931,2012,Pune,Pune Warriors,Mumbai Indians,Mumbai Indians
+932,2012,Chennai,Chennai Super Kings,Deccan Chargers,Chennai Super Kings
+933,2012,Kolkata,Kolkata Knight Riders,Pune Warriors,Kolkata Knight Riders
+934,2012,Chandigarh,Kings XI Punjab,Rajasthan Royals,Rajasthan Royals
+935,2012,Mumbai,Mumbai Indians,Chennai Super Kings,Mumbai Indians
+936,2012,Bangalore,Royal Challengers Bangalore,Deccan Chargers,Royal Challengers Bangalore
+937,2012,Delhi,Delhi Daredevils,Kolkata Knight Riders,Kolkata Knight Riders
+938,2012,Pune,Pune Warriors,Rajasthan Royals,Rajasthan Royals
+939,2012,Hyderabad,Deccan Chargers,Kings XI Punjab,Kings XI Punjab
+940,2012,Mumbai,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore
+941,2012,Jaipur,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings
+942,2012,Pune,Pune Warriors,Royal Challengers Bangalore,Royal Challengers Bangalore
+943,2012,Kolkata,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians
+944,2012,Chennai,Chennai Super Kings,Delhi Daredevils,Chennai Super Kings
+945,2012,Jaipur,Rajasthan Royals,Pune Warriors,Rajasthan Royals
+946,2012,Chandigarh,Kings XI Punjab,Deccan Chargers,Kings XI Punjab
+947,2012,Bangalore,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians
+948,2012,Kolkata,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings
+949,2012,Delhi,Delhi Daredevils,Kings XI Punjab,Delhi Daredevils
+950,2012,Mumbai,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders
+951,2012,Dharamsala,Kings XI Punjab,Chennai Super Kings,Kings XI Punjab
+952,2012,Delhi,Delhi Daredevils,Royal Challengers Bangalore,Royal Challengers Bangalore
+953,2012,Hyderabad,Deccan Chargers,Rajasthan Royals,Deccan Chargers
+954,2012,Dharamsala,Kings XI Punjab,Delhi Daredevils,Delhi Daredevils
+955,2012,Pune,Pune Warriors,Kolkata Knight Riders,Kolkata Knight Riders
+956,2012,Hyderabad,Deccan Chargers,Royal Challengers Bangalore,Deccan Chargers
+957,2012,Jaipur,Rajasthan Royals,Mumbai Indians,Mumbai Indians
+958,2012,Pune,Delhi Daredevils,Kolkata Knight Riders,Kolkata Knight Riders
+959,2012,Bangalore,Chennai Super Kings,Mumbai Indians,Chennai Super Kings
+960,2012,Chennai,Delhi Daredevils,Chennai Super Kings,Chennai Super Kings
+961,2012,Chennai,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders
+962,2013,Kolkata,Kolkata Knight Riders,Delhi Daredevils,Kolkata Knight Riders
+963,2013,Bangalore,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore
+964,2013,Hyderabad,Sunrisers Hyderabad,Pune Warriors,Sunrisers Hyderabad
+965,2013,Delhi,Delhi Daredevils,Rajasthan Royals,Rajasthan Royals
+966,2013,Chennai,Chennai Super Kings,Mumbai Indians,Mumbai Indians
+967,2013,Pune,Pune Warriors,Kings XI Punjab,Kings XI Punjab
+968,2013,Hyderabad,Sunrisers Hyderabad,Royal Challengers Bangalore,No Result
+969,2013,Jaipur,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals
+970,2013,Mumbai,Mumbai Indians,Delhi Daredevils,Mumbai Indians
+971,2013,Chandigarh,Kings XI Punjab,Chennai Super Kings,Chennai Super Kings
+972,2013,Bangalore,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore
+973,2013,Pune,Pune Warriors,Rajasthan Royals,Pune Warriors
+974,2013,Delhi,Delhi Daredevils,Sunrisers Hyderabad,Sunrisers Hyderabad
+975,2013,Mumbai,Mumbai Indians,Pune Warriors,Mumbai Indians
+976,2013,Chennai,Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings
+977,2013,Kolkata,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders
+978,2013,Jaipur,Rajasthan Royals,Kings XI Punjab,Rajasthan Royals
+979,2013,Chennai,Chennai Super Kings,Pune Warriors,Pune Warriors
+980,2013,Chandigarh,Kings XI Punjab,Kolkata Knight Riders,Kings XI Punjab
+981,2013,Bangalore,Royal Challengers Bangalore,Delhi Daredevils,No Result
+982,2013,Pune,Pune Warriors,Sunrisers Hyderabad,Sunrisers Hyderabad
+983,2013,Jaipur,Rajasthan Royals,Mumbai Indians,Rajasthan Royals
+984,2013,Delhi,Delhi Daredevils,Chennai Super Kings,Chennai Super Kings
+985,2013,Hyderabad,Sunrisers Hyderabad,Kings XI Punjab,Sunrisers Hyderabad
+986,2013,Kolkata,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings
+987,2013,Bangalore,Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore
+988,2013,Delhi,Delhi Daredevils,Mumbai Indians,Delhi Daredevils
+989,2013,Chandigarh,Kings XI Punjab,Pune Warriors,Kings XI Punjab
+990,2013,Chennai,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings
+991,2013,Bangalore,Royal Challengers Bangalore,Pune Warriors,Royal Challengers Bangalore
+992,2013,Dharamsala,Kings XI Punjab,Delhi Daredevils,Kings XI Punjab
+993,2013,Kolkata,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians
+994,2013,Chennai,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings
+995,2013,Kolkata,Kolkata Knight Riders,Kings XI Punjab,Kolkata Knight Riders
+996,2013,Jaipur,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals
+997,2013,Mumbai,Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians
+998,2013,Chennai,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings
+999,2013,Raipur,Delhi Daredevils,Pune Warriors,Delhi Daredevils
+1000,2013,Jaipur,Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals
+1001,2013,Mumbai,Mumbai Indians,Kings XI Punjab,Mumbai Indians
+1002,2013,Pune,Pune Warriors,Chennai Super Kings,Chennai Super Kings
+1003,2013,Hyderabad,Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad
+1004,2013,Raipur,Delhi Daredevils,Kolkata Knight Riders,Delhi Daredevils
+1005,2013,Chennai,Chennai Super Kings,Kings XI Punjab,Chennai Super Kings
+1006,2013,Pune,Pune Warriors,Royal Challengers Bangalore,Royal Challengers Bangalore
+1007,2013,Kolkata,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders
+1008,2013,Hyderabad,Sunrisers Hyderabad,Delhi Daredevils,Sunrisers Hyderabad
+1009,2013,Bangalore,Royal Challengers Bangalore,Kings XI Punjab,Kings XI Punjab
+1010,2013,Mumbai,Mumbai Indians,Chennai Super Kings,Mumbai Indians
+1011,2013,Jaipur,Rajasthan Royals,Pune Warriors,Rajasthan Royals
+1012,2013,Bangalore,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore
+1013,2013,Jaipur,Rajasthan Royals,Delhi Daredevils,Rajasthan Royals
+1014,2013,Mumbai,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians
+1015,2013,Hyderabad,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings
+1016,2013,Chandigarh,Kings XI Punjab,Rajasthan Royals,Rajasthan Royals
+1017,2013,Pune,Pune Warriors,Kolkata Knight Riders,Kolkata Knight Riders
+1018,2013,Delhi,Delhi Daredevils,Royal Challengers Bangalore,Royal Challengers Bangalore
+1019,2013,Pune,Pune Warriors,Mumbai Indians,Mumbai Indians
+1020,2013,Chandigarh,Kings XI Punjab,Sunrisers Hyderabad,Sunrisers Hyderabad
+1021,2013,Ranchi,Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders
+1022,2013,Jaipur,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals
+1023,2013,Delhi,Delhi Daredevils,Kings XI Punjab,Kings XI Punjab
+1024,2013,Mumbai,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians
+1025,2013,Ranchi,Kolkata Knight Riders,Pune Warriors,Pune Warriors
+1026,2013,Chennai,Chennai Super Kings,Delhi Daredevils,Chennai Super Kings
+1027,2013,Mumbai,Mumbai Indians,Rajasthan Royals,Mumbai Indians
+1028,2013,Chandigarh,Kings XI Punjab,Royal Challengers Bangalore,Kings XI Punjab
+1029,2013,Hyderabad,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad
+1030,2013,Dharamsala,Kings XI Punjab,Mumbai Indians,Kings XI Punjab
+1031,2013,Pune,Pune Warriors,Delhi Daredevils,Pune Warriors
+1032,2013,Bangalore,Royal Challengers Bangalore,Chennai Super Kings,Royal Challengers Bangalore
+1033,2013,Hyderabad,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad
+1034,2013,Delhi,Chennai Super Kings,Mumbai Indians,Chennai Super Kings
+1035,2013,Delhi,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals
+1036,2013,Kolkata,Mumbai Indians,Rajasthan Royals,Mumbai Indians
+1037,2013,Kolkata,Chennai Super Kings,Mumbai Indians,Mumbai Indians
+1038,2014,Abu Dhabi,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders
+1039,2014,Unknown,Delhi Daredevils,Royal Challengers Bangalore,Royal Challengers Bangalore
+1040,2014,Abu Dhabi,Chennai Super Kings,Kings XI Punjab,Kings XI Punjab
+1041,2014,Abu Dhabi,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals
+1042,2014,Unknown,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore
+1043,2014,Unknown,Kolkata Knight Riders,Delhi Daredevils,Delhi Daredevils
+1044,2014,Unknown,Rajasthan Royals,Kings XI Punjab,Kings XI Punjab
+1045,2014,Abu Dhabi,Chennai Super Kings,Delhi Daredevils,Chennai Super Kings
+1046,2014,Unknown,Kings XI Punjab,Sunrisers Hyderabad,Kings XI Punjab
+1047,2014,Unknown,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings
+1048,2014,Unknown,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders
+1049,2014,Unknown,Sunrisers Hyderabad,Delhi Daredevils,Sunrisers Hyderabad
+1050,2014,Unknown,Chennai Super Kings,Mumbai Indians,Chennai Super Kings
+1051,2014,Abu Dhabi,Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals
+1052,2014,Abu Dhabi,Kolkata Knight Riders,Kings XI Punjab,Kings XI Punjab
+1053,2014,Unknown,Delhi Daredevils,Mumbai Indians,Delhi Daredevils
+1054,2014,Unknown,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings
+1055,2014,Unknown,Kings XI Punjab,Royal Challengers Bangalore,Kings XI Punjab
+1056,2014,Abu Dhabi,Kolkata Knight Riders,Rajasthan Royals,No Result
+1057,2014,Unknown,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad
+1058,2014,Ranchi,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings
+1059,2014,Mumbai,Mumbai Indians,Kings XI Punjab,Mumbai Indians
+1060,2014,Delhi,Delhi Daredevils,Rajasthan Royals,Rajasthan Royals
+1061,2014,Bangalore,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore
+1062,2014,Ahmedabad,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals
+1063,2014,Delhi,Delhi Daredevils,Chennai Super Kings,Chennai Super Kings
+1064,2014,Mumbai,Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians
+1065,2014,Delhi,Delhi Daredevils,Kolkata Knight Riders,Kolkata Knight Riders
+1066,2014,Cuttack,Kings XI Punjab,Chennai Super Kings,Kings XI Punjab
+1067,2014,Ahmedabad,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad
+1068,2014,Bangalore,Royal Challengers Bangalore,Kings XI Punjab,Kings XI Punjab
+1069,2014,Delhi,Delhi Daredevils,Sunrisers Hyderabad,Sunrisers Hyderabad
+1070,2014,Mumbai,Mumbai Indians,Chennai Super Kings,Chennai Super Kings
+1071,2014,Cuttack,Kings XI Punjab,Kolkata Knight Riders,Kolkata Knight Riders
+1072,2014,Bangalore,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals
+1073,2014,Hyderabad,Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians
+1074,2014,Ranchi,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings
+1075,2014,Bangalore,Royal Challengers Bangalore,Delhi Daredevils,Royal Challengers Bangalore
+1076,2014,Hyderabad,Sunrisers Hyderabad,Kings XI Punjab,Kings XI Punjab
+1077,2014,Cuttack,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders
+1078,2014,Ahmedabad,Rajasthan Royals,Delhi Daredevils,Rajasthan Royals
+1079,2014,Ranchi,Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore
+1080,2014,Hyderabad,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders
+1081,2014,Ahmedabad,Rajasthan Royals,Mumbai Indians,Mumbai Indians
+1082,2014,Delhi,Delhi Daredevils,Kings XI Punjab,Kings XI Punjab
+1083,2014,Hyderabad,Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad
+1084,2014,Kolkata,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders
+1085,2014,Chandigarh,Kings XI Punjab,Mumbai Indians,Mumbai Indians
+1086,2014,Kolkata,Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders
+1087,2014,Ranchi,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad
+1088,2014,Mumbai,Mumbai Indians,Delhi Daredevils,Mumbai Indians
+1089,2014,Chandigarh,Kings XI Punjab,Rajasthan Royals,Kings XI Punjab
+1090,2014,Bangalore,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings
+1091,2014,Kolkata,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders
+1092,2014,Chandigarh,Kings XI Punjab,Delhi Daredevils,Kings XI Punjab
+1093,2014,Mumbai,Mumbai Indians,Rajasthan Royals,Mumbai Indians
+1094,2014,Kolkata,Kings XI Punjab,Kolkata Knight Riders,Kolkata Knight Riders
+1095,2014,Mumbai,Chennai Super Kings,Mumbai Indians,Chennai Super Kings
+1096,2014,Mumbai,Chennai Super Kings,Kings XI Punjab,Kings XI Punjab
+1097,2014,Bangalore,Kolkata Knight Riders,Kings XI Punjab,Kolkata Knight Riders
+1098,2015,Kolkata,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders
+1099,2015,Chennai,Chennai Super Kings,Delhi Daredevils,Chennai Super Kings
+1100,2015,Pune,Kings XI Punjab,Rajasthan Royals,Rajasthan Royals
+1101,2015,Chennai,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings
+1102,2015,Kolkata,Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore
+1103,2015,Delhi,Delhi Daredevils,Rajasthan Royals,Rajasthan Royals
+1104,2015,Mumbai,Mumbai Indians,Kings XI Punjab,Kings XI Punjab
+1105,2015,Bangalore,Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad
+1106,2015,Ahmedabad,Rajasthan Royals,Mumbai Indians,Rajasthan Royals
+1107,2015,Kolkata,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders
+1108,2015,Pune,Kings XI Punjab,Delhi Daredevils,Delhi Daredevils
+1109,2015,Visakhapatnam,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals
+1110,2015,Mumbai,Mumbai Indians,Chennai Super Kings,Chennai Super Kings
+1111,2015,Visakhapatnam,Sunrisers Hyderabad,Delhi Daredevils,Delhi Daredevils
+1112,2015,Pune,Kings XI Punjab,Kolkata Knight Riders,Kolkata Knight Riders
+1113,2015,Ahmedabad,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals
+1114,2015,Bangalore,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians
+1115,2015,Delhi,Delhi Daredevils,Kolkata Knight Riders,Kolkata Knight Riders
+1116,2015,Ahmedabad,Rajasthan Royals,Kings XI Punjab,No Result
+1117,2015,Visakhapatnam,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad
+1118,2015,Bangalore,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings
+1119,2015,Delhi,Delhi Daredevils,Mumbai Indians,Delhi Daredevils
+1120,2015,Ahmedabad,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore
+1121,2015,Mumbai,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians
+1122,2015,Chennai,Chennai Super Kings,Kings XI Punjab,Chennai Super Kings
+1123,2015,Delhi,Delhi Daredevils,Royal Challengers Bangalore,Royal Challengers Bangalore
+1124,2015,Chandigarh,Kings XI Punjab,Sunrisers Hyderabad,Sunrisers Hyderabad
+1125,2015,Kolkata,Kolkata Knight Riders,Delhi Daredevils,Kolkata Knight Riders
+1126,2015,Bangalore,Royal Challengers Bangalore,Rajasthan Royals,No Result
+1127,2015,Chennai,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings
+1128,2015,Delhi,Delhi Daredevils,Kings XI Punjab,Delhi Daredevils
+1129,2015,Mumbai,Mumbai Indians,Rajasthan Royals,Mumbai Indians
+1130,2015,Bangalore,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore
+1131,2015,Hyderabad,Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad
+1132,2015,Chandigarh,Kings XI Punjab,Mumbai Indians,Mumbai Indians
+1133,2015,Mumbai,Rajasthan Royals,Delhi Daredevils,Rajasthan Royals
+1134,2015,Chennai,Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings
+1135,2015,Kolkata,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders
+1136,2015,Mumbai,Mumbai Indians,Delhi Daredevils,Mumbai Indians
+1137,2015,Bangalore,Royal Challengers Bangalore,Kings XI Punjab,Royal Challengers Bangalore
+1138,2015,Mumbai,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad
+1139,2015,Chennai,Chennai Super Kings,Mumbai Indians,Mumbai Indians
+1140,2015,Kolkata,Kolkata Knight Riders,Kings XI Punjab,Kolkata Knight Riders
+1141,2015,Raipur,Delhi Daredevils,Sunrisers Hyderabad,Sunrisers Hyderabad
+1142,2015,Mumbai,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore
+1143,2015,Chennai,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings
+1144,2015,Hyderabad,Sunrisers Hyderabad,Kings XI Punjab,Sunrisers Hyderabad
+1145,2015,Raipur,Delhi Daredevils,Chennai Super Kings,Delhi Daredevils
+1146,2015,Chandigarh,Kings XI Punjab,Royal Challengers Bangalore,Kings XI Punjab
+1147,2015,Mumbai,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians
+1148,2015,Hyderabad,Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore
+1149,2015,Chandigarh,Kings XI Punjab,Chennai Super Kings,Chennai Super Kings
+1150,2015,Mumbai,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals
+1151,2015,Bangalore,Royal Challengers Bangalore,Delhi Daredevils,No Result
+1152,2015,Hyderabad,Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians
+1153,2015,Mumbai,Chennai Super Kings,Mumbai Indians,Mumbai Indians
+1154,2015,Pune,Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore
+1155,2015,Ranchi,Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings
+1156,2015,Kolkata,Mumbai Indians,Chennai Super Kings,Mumbai Indians
+1157,2016,Mumbai,Mumbai Indians,Rising Pune Supergiants,Rising Pune Supergiants
+1158,2016,Kolkata,Kolkata Knight Riders,Delhi Daredevils,Kolkata Knight Riders
+1159,2016,Chandigarh,Kings XI Punjab,Gujarat Lions,Gujarat Lions
+1160,2016,Bangalore,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore
+1161,2016,Kolkata,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians
+1162,2016,Rajkot,Gujarat Lions,Rising Pune Supergiants,Gujarat Lions
+1163,2016,Delhi,Delhi Daredevils,Kings XI Punjab,Delhi Daredevils
+1164,2016,Hyderabad,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders
+1165,2016,Mumbai,Mumbai Indians,Gujarat Lions,Gujarat Lions
+1166,2016,Chandigarh,Kings XI Punjab,Rising Pune Supergiants,Kings XI Punjab
+1167,2016,Bangalore,Royal Challengers Bangalore,Delhi Daredevils,Delhi Daredevils
+1168,2016,Hyderabad,Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad
+1169,2016,Chandigarh,Kings XI Punjab,Kolkata Knight Riders,Kolkata Knight Riders
+1170,2016,Mumbai,Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians
+1171,2016,Rajkot,Gujarat Lions,Sunrisers Hyderabad,Sunrisers Hyderabad
+1172,2016,Pune,Rising Pune Supergiants,Royal Challengers Bangalore,Royal Challengers Bangalore
+1173,2016,Delhi,Delhi Daredevils,Mumbai Indians,Delhi Daredevils
+1174,2016,Hyderabad,Sunrisers Hyderabad,Kings XI Punjab,Sunrisers Hyderabad
+1175,2016,Rajkot,Gujarat Lions,Royal Challengers Bangalore,Gujarat Lions
+1176,2016,Pune,Rising Pune Supergiants,Kolkata Knight Riders,Kolkata Knight Riders
+1177,2016,Chandigarh,Kings XI Punjab,Mumbai Indians,Mumbai Indians
+1178,2016,Hyderabad,Sunrisers Hyderabad,Rising Pune Supergiants,Rising Pune Supergiants
+1179,2016,Delhi,Delhi Daredevils,Gujarat Lions,Gujarat Lions
+1180,2016,Mumbai,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians
+1181,2016,Pune,Rising Pune Supergiants,Gujarat Lions,Gujarat Lions
+1182,2016,Delhi,Delhi Daredevils,Kolkata Knight Riders,Delhi Daredevils
+1183,2016,Hyderabad,Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad
+1184,2016,Rajkot,Gujarat Lions,Kings XI Punjab,Kings XI Punjab
+1185,2016,Pune,Rising Pune Supergiants,Mumbai Indians,Mumbai Indians
+1186,2016,Bangalore,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders
+1187,2016,Rajkot,Gujarat Lions,Delhi Daredevils,Delhi Daredevils
+1188,2016,Kolkata,Kolkata Knight Riders,Kings XI Punjab,Kolkata Knight Riders
+1189,2016,Delhi,Delhi Daredevils,Rising Pune Supergiants,Rising Pune Supergiants
+1190,2016,Hyderabad,Sunrisers Hyderabad,Gujarat Lions,Sunrisers Hyderabad
+1191,2016,Bangalore,Royal Challengers Bangalore,Rising Pune Supergiants,Royal Challengers Bangalore
+1192,2016,Chandigarh,Kings XI Punjab,Delhi Daredevils,Kings XI Punjab
+1193,2016,Visakhapatnam,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad
+1194,2016,Kolkata,Kolkata Knight Riders,Gujarat Lions,Gujarat Lions
+1195,2016,Chandigarh,Kings XI Punjab,Royal Challengers Bangalore,Royal Challengers Bangalore
+1196,2016,Visakhapatnam,Rising Pune Supergiants,Sunrisers Hyderabad,Sunrisers Hyderabad
+1197,2016,Bangalore,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians
+1198,2016,Hyderabad,Sunrisers Hyderabad,Delhi Daredevils,Delhi Daredevils
+1199,2016,Visakhapatnam,Mumbai Indians,Kings XI Punjab,Kings XI Punjab
+1200,2016,Bangalore,Royal Challengers Bangalore,Gujarat Lions,Royal Challengers Bangalore
+1201,2016,Kolkata,Kolkata Knight Riders,Rising Pune Supergiants,Kolkata Knight Riders
+1202,2016,Chandigarh,Kings XI Punjab,Sunrisers Hyderabad,Sunrisers Hyderabad
+1203,2016,Visakhapatnam,Mumbai Indians,Delhi Daredevils,Mumbai Indians
+1204,2016,Kolkata,Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore
+1205,2016,Visakhapatnam,Rising Pune Supergiants,Delhi Daredevils,Rising Pune Supergiants
+1206,2016,Bangalore,Royal Challengers Bangalore,Kings XI Punjab,Royal Challengers Bangalore
+1207,2016,Kanpur,Gujarat Lions,Kolkata Knight Riders,Gujarat Lions
+1208,2016,Raipur,Delhi Daredevils,Sunrisers Hyderabad,Delhi Daredevils
+1209,2016,Visakhapatnam,Rising Pune Supergiants,Kings XI Punjab,Rising Pune Supergiants
+1210,2016,Kanpur,Gujarat Lions,Mumbai Indians,Gujarat Lions
+1211,2016,Kolkata,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders
+1212,2016,Raipur,Delhi Daredevils,Royal Challengers Bangalore,Royal Challengers Bangalore
+1213,2016,Bangalore,Gujarat Lions,Royal Challengers Bangalore,Royal Challengers Bangalore
+1214,2016,Delhi,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad
+1215,2016,Delhi,Gujarat Lions,Sunrisers Hyderabad,Sunrisers Hyderabad
+1216,2016,Bangalore,Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad
